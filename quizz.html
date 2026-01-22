@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quizz Web</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">M. Moncef Dabbech</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages & Expériences</a></li>
+        <li><a href="manifestations.html">Manifestations</a></li>
+        <li><a href="quizz.html" class="active">Quizz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-hero small-hero">
+      <h1>Quizz Développement Web</h1>
+      <p class="subtitle">Testez vos connaissances en HTML, CSS et JavaScript (15 questions)</p>
+    </section>
+
+    <section class="quizz-section">
+      <form id="quizzForm">
+        <!-- HTML -->
+        <div class="quizz-category">
+          <h2><i class="fab fa-html5"></i> HTML (5 questions)</h2>
+
+          <div class="question">
+            <p>1. Quel élément HTML est utilisé pour créer un lien ?</p>
+            <label><input type="radio" name="q1" value="a"> a) &lt;link&gt;</label>
+            <label><input type="radio" name="q1" value="b"> b) &lt;a&gt;</label>
+            <label><input type="radio" name="q1" value="c"> c) &lt;href&gt;</label>
+          </div>
+
+          <div class="question">
+            <p>2. Quel est le rôle de l’attribut alt dans &lt;img&gt; ?</p>
+            <label><input type="radio" name="q2" value="a"> a) Changer la taille de l’image</label>
+            <label><input type="radio" name="q2" value="b"> b) Fournir un texte alternatif si l’image ne s’affiche pas</label>
+            <label><input type="radio" name="q2" value="c"> c) Colorer l’image</label>
+          </div>
+
+          <div class="question">
+            <p>3. Quel élément HTML est utilisé pour créer une liste ordonnée ?</p>
+            <label><input type="radio" name="q3" value="a"> a) &lt;ul&gt;</label>
+            <label><input type="radio" name="q3" value="b"> b) &lt;ol&gt;</label>
+            <label><input type="radio" name="q3" value="c"> c) &lt;li&gt;</label>
+          </div>
+
+          <div class="question">
+            <p>4. Quelle est la différence entre &lt;strong&gt; et &lt;b&gt; ?</p>
+            <label><input type="radio" name="q4" value="a"> a) Il n’y a pas de différence</label>
+            <label><input type="radio" name="q4" value="b"> b) &lt;strong&gt; donne un sens important au texte, &lt;b&gt; rend le texte juste en gras</label>
+            <label><input type="radio" name="q4" value="c"> c) &lt;b&gt; donne un sens important au texte, &lt;strong&gt; rend le texte juste en gras</label>
+          </div>
+
+          <div class="question">
+            <p>5. Quel élément HTML est utilisé pour intégrer une vidéo ?</p>
+            <label><input type="radio" name="q5" value="a"> a) &lt;video&gt;</label>
+            <label><input type="radio" name="q5" value="b"> b) &lt;media&gt;</label>
+            <label><input type="radio" name="q5" value="c"> c) &lt;movie&gt;</label>
+          </div>
+        </div>
+
+        <!-- CSS -->
+        <div class="quizz-category">
+          <h2><i class="fab fa-css3-alt"></i> CSS (5 questions)</h2>
+
+          <div class="question">
+            <p>6. Quelle propriété CSS est utilisée pour changer la couleur du texte ?</p>
+            <label><input type="radio" name="q6" value="a"> a) background-color</label>
+            <label><input type="radio" name="q6" value="b"> b) color</label>
+            <label><input type="radio" name="q6" value="c"> c) text-color</label>
+          </div>
+
+          <div class="question">
+            <p>7. Quelle est la différence entre id et class en CSS ?</p>
+            <label><input type="radio" name="q7" value="a"> a) id ne peut être utilisé qu’une seule fois, class peut être réutilisé</label>
+            <label><input type="radio" name="q7" value="b"> b) id peut être réutilisé, class ne peut être utilisé qu’une seule fois</label>
+            <label><input type="radio" name="q7" value="c"> c) Il n’y a pas de différence</label>
+          </div>
+
+          <div class="question">
+            <p>8. Quelle valeur de position rend un élément fixe par rapport à la fenêtre ?</p>
+            <label><input type="radio" name="q8" value="a"> a) relative</label>
+            <label><input type="radio" name="q8" value="b"> b) absolute</label>
+            <label><input type="radio" name="q8" value="c"> c) fixed</label>
+          </div>
+
+          <div class="question">
+            <p>9. Quelle propriété CSS est utilisée pour changer la police ?</p>
+            <label><input type="radio" name="q9" value="a"> a) font-family</label>
+            <label><input type="radio" name="q9" value="b"> b) text-style</label>
+            <label><input type="radio" name="q9" value="c"> c) font-style</label>
+          </div>
+
+          <div class="question">
+            <p>10. Quelle propriété CSS est utilisée pour changer la taille d’un élément ?</p>
+            <label><input type="radio" name="q10" value="a"> a) width et height</label>
+            <label><input type="radio" name="q10" value="b"> b) size</label>
+            <label><input type="radio" name="q10" value="c"> c) dimension</label>
+          </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="quizz-category">
+          <h2><i class="fab fa-js"></i> JavaScript (5 questions)</h2>
+
+          <div class="question">
+            <p>11. Comment déclarer une variable en JavaScript ?</p>
+            <label><input type="radio" name="q11" value="a"> a) var</label>
+            <label><input type="radio" name="q11" value="b"> b) variable</label>
+            <label><input type="radio" name="q11" value="c"> c) letme</label>
+          </div>
+
+          <div class="question">
+            <p>12. Quelle fonction est utilisée pour afficher un message pop-up ?</p>
+            <label><input type="radio" name="q12" value="a"> a) prompt()</label>
+            <label><input type="radio" name="q12" value="b"> b) alert()</label>
+            <label><input type="radio" name="q12" value="c"> c) console.log()</label>
+          </div>
+
+          <div class="question">
+            <p>13. Comment écrire une condition en JavaScript ?</p>
+            <label><input type="radio" name="q13" value="a"> a) if (condition) { ... }</label>
+            <label><input type="radio" name="q13" value="b"> b) when (condition) { ... }</label>
+            <label><input type="radio" name="q13" value="c"> c) case (condition) { ... }</label>
+          </div>
+
+          <div class="question">
+            <p>14. Quelle méthode est utilisée pour ajouter un élément à la fin d’un tableau ?</p>
+            <label><input type="radio" name="q14" value="a"> a) push()</label>
+            <label><input type="radio" name="q14" value="b"> b) pop()</label>
+            <label><input type="radio" name="q14" value="c"> c) shift()</label>
+          </div>
+
+          <div class="question">
+            <p>15. Quel événement est utilisé lorsqu’on clique sur un bouton en JavaScript ?</p>
+            <label><input type="radio" name="q15" value="a"> a) onmouseover</label>
+            <label><input type="radio" name="q15" value="b"> b) onclick</label>
+            <label><input type="radio" name="q15" value="c"> c) onhover</label>
+          </div>
+        </div>
+
+        <div class="quizz-actions">
+          <button type="button" id="submitQuizz">Valider mes réponses</button>
+        </div>
+      </form>
+
+      <!-- Résultats (caché au début) -->
+      <div id="results" class="results-container" style="display: none;">
+        <h2>Résultats du Quizz</h2>
+        <div class="score-grid">
+          <div class="score-card">
+            <h3>HTML</h3>
+            <div class="score-circle" id="htmlScore">0/5</div>
+          </div>
+          <div class="score-card">
+            <h3>CSS</h3>
+            <div class="score-circle" id="cssScore">0/5</div>
+          </div>
+          <div class="score-card">
+            <h3>JavaScript</h3>
+            <div class="score-circle" id="jsScore">0/5</div>
+          </div>
+        </div>
+
+        <div class="final-result">
+          <h3>Note finale</h3>
+          <div class="final-circle" id="finalCircle">
+            <span id="finalScore">0%</span>
+          </div>
+          <p id="finalMessage"></p>
+        </div>
+
+        <button id="restartQuizz">Recommencer le quizz</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 – M. Moncef Dabbech </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
